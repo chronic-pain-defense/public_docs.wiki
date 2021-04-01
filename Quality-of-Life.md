@@ -1,3 +1,5 @@
+# Quality of life
+
 Quality of life. I've come to dislike this term a bit. It conjures up too many images of "nice to haves." Things that aren't critical to your life, just some quality improvements.
 
 For many chronic pain patients, "quality of life" means being able to take a shower at all or being able to walk more than a few yards. In my case, to stand for more than two to three minutes. Last but not least, the ability to work in order to provide for one's family. Many have already lost this fight and have also been denied disability to add insult to injury.
